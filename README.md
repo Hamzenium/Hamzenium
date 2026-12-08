@@ -56,6 +56,27 @@
     </td>
   </tr>
   <tr>
+    <td><code>APPLIED ML</code></td>
+    <td>
+      <img src="https://img.shields.io/badge/PyTorch-0d1f0d?style=flat-square&logo=pytorch&logoColor=39ff14"/>
+      <img src="https://img.shields.io/badge/TensorFlow-0d1f0d?style=flat-square&logo=tensorflow&logoColor=39ff14"/>
+      <img src="https://img.shields.io/badge/Hugging%20Face-0d1f0d?style=flat-square&logo=huggingface&logoColor=39ff14"/>
+      <img src="https://img.shields.io/badge/ONNX-0d1f0d?style=flat-square&logo=onnx&logoColor=39ff14"/>
+      <img src="https://img.shields.io/badge/pgvector-0d1f0d?style=flat-square&logo=postgresql&logoColor=39ff14"/>
+      <img src="https://img.shields.io/badge/MLflow-0d1f0d?style=flat-square&logo=mlflow&logoColor=39ff14"/>
+    </td>
+  </tr>
+  <tr>
+    <td><code>DEVOPS</code></td>
+    <td>
+      <img src="https://img.shields.io/badge/Linux-0d1f0d?style=flat-square&logo=linux&logoColor=39ff14"/>
+      <img src="https://img.shields.io/badge/Bash-0d1f0d?style=flat-square&logo=gnubash&logoColor=39ff14"/>
+      <img src="https://img.shields.io/badge/Docker-0d1f0d?style=flat-square&logo=docker&logoColor=39ff14"/>
+      <img src="https://img.shields.io/badge/GitLab%20CI-0d1f0d?style=flat-square&logo=gitlab&logoColor=39ff14"/>
+      <img src="https://img.shields.io/badge/Jenkins-0d1f0d?style=flat-square&logo=jenkins&logoColor=39ff14"/>
+    </td>
+  </tr>
+  <tr>
     <td><code>APIS</code></td>
     <td>
       <img src="https://img.shields.io/badge/REST-0d1f0d?style=flat-square&logoColor=39ff14"/>
