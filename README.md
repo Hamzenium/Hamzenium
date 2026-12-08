@@ -89,7 +89,6 @@
 | **3rd** | Hack ITE 2023 |
 
 ---
-
 ### `[ SYS.TELEMETRY ]`
 
 <div align="center">
