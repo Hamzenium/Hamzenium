@@ -103,10 +103,10 @@
 
 ### `[ SYS.OPEN_SOURCE ]`
 
-| Repo | Payload |
-|:-----|:--------|
-| [<img src="https://img.shields.io/badge/-0d1f0d?style=flat-square&logo=kubernetes&logoColor=39ff14"/>](https://github.com/etcd-io/etcd-operator) **etcd-io/etcd-operator** | CNCF Kubernetes Operator for automated etcd cluster management |
-| [<img src="https://img.shields.io/badge/-0d1f0d?style=flat-square&logo=huggingface&logoColor=39ff14"/>](https://huggingface.co/Hamzenium/ViT-Deepfake-Classifier) **ViT-Deepfake-Classifier** | Vision Transformer for deepfake detection on Hugging Face (~200 monthly downloads) |
+| | Repo | Payload |
+|:-:|:-----|:--------|
+| [<img src="https://img.shields.io/badge/-0d1f0d?style=flat-square&logo=kubernetes&logoColor=39ff14" height="20"/>](https://github.com/etcd-io/etcd-operator) | **etcd-io/etcd-operator** | CNCF Kubernetes Operator for automated etcd cluster management |
+| [<img src="https://img.shields.io/badge/-0d1f0d?style=flat-square&logo=huggingface&logoColor=39ff14" height="20"/>](https://huggingface.co/Hamzenium/ViT-Deepfake-Classifier) | **ViT-Deepfake-Classifier** | Vision Transformer for deepfake detection on Hugging Face (~200 monthly downloads) |
 
 ---
 
