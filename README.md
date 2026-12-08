@@ -30,9 +30,26 @@
 ### `[ SYS.STACK ]`
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,go,cpp,kubernetes,docker,pytorch,postgres,linux,git&theme=dark"/>
+  <code>LANGUAGES</code>&nbsp;
+  <img src="https://img.shields.io/badge/Java-0d1f0d?style=flat-square&logo=openjdk&logoColor=39ff14"/>
+  <img src="https://img.shields.io/badge/Python-0d1f0d?style=flat-square&logo=python&logoColor=39ff14"/>
+  <img src="https://img.shields.io/badge/C%2B%2B-0d1f0d?style=flat-square&logo=cplusplus&logoColor=39ff14"/>
+  <img src="https://img.shields.io/badge/SQL-0d1f0d?style=flat-square&logoColor=39ff14"/>
+  <br/>
+  <code>FRAMEWORKS</code>&nbsp;
+  <img src="https://img.shields.io/badge/Spring%20Boot-0d1f0d?style=flat-square&logo=springboot&logoColor=39ff14"/>
+  <img src="https://img.shields.io/badge/FastAPI-0d1f0d?style=flat-square&logo=fastapi&logoColor=39ff14"/>
+  <img src="https://img.shields.io/badge/React-0d1f0d?style=flat-square&logo=react&logoColor=39ff14"/>
+  <br/>
+  <code>DATA + MQ</code>&nbsp;
+  <img src="https://img.shields.io/badge/PostgreSQL-0d1f0d?style=flat-square&logo=postgresql&logoColor=39ff14"/>
+  <img src="https://img.shields.io/badge/Redis-0d1f0d?style=flat-square&logo=redis&logoColor=39ff14"/>
+  <img src="https://img.shields.io/badge/RabbitMQ-0d1f0d?style=flat-square&logo=rabbitmq&logoColor=39ff14"/>
+  <br/>
+  <code>APIS</code>&nbsp;
+  <img src="https://img.shields.io/badge/REST-0d1f0d?style=flat-square&logoColor=39ff14"/>
+  <img src="https://img.shields.io/badge/gRPC-0d1f0d?style=flat-square&logoColor=39ff14"/>
 </p>
-<!-- Edit the list: https://github.com/tandpfun/skill-icons#icons-list -->
 
 ---
 
