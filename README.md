@@ -26,7 +26,6 @@
 ```
 
 ---
-
 ### `[ SYS.STACK ]`
 
 <table>
@@ -82,8 +81,11 @@
     <td><code>APIS</code></td>
     <td>
       <img src="https://img.shields.io/badge/REST-0d1f0d?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzlmZjE0IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTcgMTBoMTRsLTQtNCIvPjxwYXRoIGQ9Ik0xNyAxNEgzbDQgNCIvPjwvc3ZnPg%3D%3D"/>
-      <img src="https://img.shields.io/badge/gRPC-0d1f0d?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAy
-            
+      <img src="https://img.shields.io/badge/gRPC-0d1f0d?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzlmZjE0IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSI1IiByPSIyIi8%2BPGNpcmNsZSBjeD0iNSIgY3k9IjE5IiByPSIyIi8%2BPGNpcmNsZSBjeD0iMTkiIGN5PSIxOSIgcj0iMiIvPjxwYXRoIGQ9Ik0xMiA3djVNMTIgMTJsLTYgNU0xMiAxMmw2IDUiLz48L3N2Zz4%3D"/>
+    </td>
+  </tr>
+</table>
+
 ---
 
 ### `[ SYS.EXPERIENCE ]`
