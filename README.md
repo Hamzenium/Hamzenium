@@ -40,14 +40,14 @@
 
 | Period | Role | Company |
 |:-------|:-----|:--------|
-| May 2025 – Aug 2025 | Software Engineer (Co-op), Core Algorithms | **Kinaxis** |
+| May 2025 – Aug 2025 | Software Engineer, Core Algorithms | **Kinaxis** |
 | Mar 2025 – May 2025 | Machine Learning Engineer | **RBC Borealis** |
-| May 2024 – Aug 2024 | Software Engineer (Co-op) | **BlackBerry QNX** |
+| May 2024 – Aug 2024 | Software Engineer | **BlackBerry QNX** |
 | Sep 2023 – Apr 2024 | Undergraduate Research Assistant | **PICSSL Lab** |
 | Aug 2023 – Aug 2024 | Co-founder & Software Engineer | **CelAI** |
-| May 2023 – Aug 2023 | Software Engineer (Co-op) | **PwC** |
-| May 2023 – Aug 2023 | Software Engineer (Co-op) | **BEST – Lab2Client** |
-| Nov 2022 – Apr 2023 | Software Engineer (Co-op) | **Ontario Government** |
+| May 2023 – Aug 2023 | Software Engineer | **PwC** |
+| May 2023 – Aug 2023 | Software Engineer | **BEST – Lab2Client** |
+| Nov 2022 – Apr 2023 | Software Engineer | **Ontario Government** |
 
 ---
 
