@@ -94,7 +94,7 @@
 | Mar 2025 – May 2025 | Machine Learning Engineer | **RBC Borealis** |
 | May 2024 – Aug 2024 | Software Engineer | **BlackBerry** |
 | Sep 2023 – Apr 2024 | Undergraduate Research Assistant | **PICSSL Lab** |
-| Aug 2023 – Aug 2024 | Co-founder & Software Engineer | **CelAI** |
+| Aug 2023 – Aug 2024 | Builder | **CelAI** |
 | May 2023 – Aug 2023 | Software Engineer | **PwC** |
 | May 2023 – Aug 2023 | Software Engineer | **BEST – Lab2Client** |
 | Nov 2022 – Apr 2023 | Software Engineer | **Ontario Government** |
