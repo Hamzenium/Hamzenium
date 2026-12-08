@@ -1,16 +1,18 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020402,50:0b3d0b,100:39ff14&height=160&section=header&text=HAMZA%3A%3A0xFF&fontSize=34&fontColor=39ff14&fontAlign=50&fontAlignY=42&desc=%D9%85%D9%86%20%D8%AC%D8%A7%DA%BA%20%D8%A8%D8%A7%D8%B2%D9%85&descSize=24&descAlignY=68&descColor=9be89b" alt="HAMZENIUM - من جان بازم"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020402,50:0b3d0b,100:39ff14&height=160&section=header&text=HAMZA%20%2F%2F%20DEV&fontSize=46&fontColor=39ff14&fontAlign=50&fontAlignY=42&desc=backend%20%7C%20distributed%20systems%20%7C%20applied%20ML&descSize=15&descAlignY=66&descColor=9be89b" alt="header"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=900&color=39FF14&background=0A0F0A00&center=true&vCenter=true&width=640&lines=root%40hamzenium%3A~%24+.%2Finit+--systems;Compiling+reliable+backends...;Patching+distributed+systems...;Training+models.+Shipping+code.;ACCESS+GRANTED" alt="typing"/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=900&color=39FF14&background=0A0F0A00&center=true&vCenter=true&width=640&lines=root%40hamza%3A~%24+.%2Finit+--systems;Compiling+reliable+backends...;Patching+distributed+systems...;Training+models.+Shipping+code.;ACCESS+GRANTED" alt="typing"/></a>
 
 <br/>
 
-<a href="https://github.com/Hamzenium"><img src="https://img.shields.io/badge/GITHUB-0d1f0d?style=for-the-badge&logo=github&logoColor=39ff14"/></a>
-<a href="https://huggingface.co/Hamzenium"><img src="https://img.shields.io/badge/HUGGING%20FACE-0d1f0d?style=for-the-badge&logo=huggingface&logoColor=39ff14"/></a>
-<!-- <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LINKEDIN-0d1f0d?style=for-the-badge&logo=linkedin&logoColor=39ff14"/></a> -->
+<a href="https://github.com/Hamzenium"><img src="https://img.shields.io/badge/GITHUB-Hamzenium-0a0f0a?style=for-the-badge&logo=github&logoColor=39ff14&labelColor=0a0f0a&color=39ff14"/></a>
+<a href="https://huggingface.co/Hamzenium"><img src="https://img.shields.io/badge/HUGGING%20FACE-Hamzenium-0a0f0a?style=for-the-badge&logo=huggingface&logoColor=39ff14&labelColor=0a0f0a&color=39ff14"/></a>
+<!-- <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LINKEDIN-connect-0a0f0a?style=for-the-badge&logo=linkedin&logoColor=39ff14&labelColor=0a0f0a&color=39ff14"/></a> -->
 
 </div>
+
+---
 
 ---
 
