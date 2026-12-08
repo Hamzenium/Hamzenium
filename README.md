@@ -94,7 +94,7 @@
 |:-------|:-----|:--------|
 | May 2025 – Aug 2025 | Software Engineer, Core Algorithms | **Kinaxis** |
 | Mar 2025 – May 2025 | Machine Learning Engineer | **RBC Borealis** |
-| May 2024 – Aug 2024 | Software Engineer | **BlackBerry QNX** |
+| May 2024 – Aug 2024 | Software Engineer | **BlackBerry** |
 | Sep 2023 – Apr 2024 | Undergraduate Research Assistant | **PICSSL Lab** |
 | Aug 2023 – Aug 2024 | Co-founder & Software Engineer | **CelAI** |
 | May 2023 – Aug 2023 | Software Engineer | **PwC** |
