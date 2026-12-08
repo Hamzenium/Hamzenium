@@ -20,7 +20,7 @@
       ___
      [o_o]     root@hamzenium:~$ whoami
     /|_=_|\    > engineer
-     d   b     > focus: backend, distributed systems, applied ML
+     d   b     > focus: backend, distributed systems, applied ml
                > status: online
                > currently: Building DistributeX // contributing to etcd-operator
 ```
