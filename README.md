@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020402,50:0b3d0b,100:39ff14&height=160&section=header&text=HAMZA&fontSize=46&fontColor=39ff14&fontAlign=50&fontAlignY=42&desc=backend%20%7C%20distributed%20systems%20%7C%20applied%20ML&descSize=15&descAlignY=66&descColor=9be89b" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020402,50:0b3d0b,100:39ff14&height=160&section=header&text=HAMZENIUM&fontSize=46&fontColor=39ff14&fontAlign=50&fontAlignY=42&desc=backend%20%7C%20distributed%20systems%20%7C%20applied%20ML&descSize=15&descAlignY=66&descColor=9be89b" alt="header"/>
+
+<h3 align="center"><span dir="rtl">من جاں بازم</span></h3>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=900&color=39FF14&background=0A0F0A00&center=true&vCenter=true&width=640&lines=root%40hamza%3A~%24+.%2Finit+--systems;Compiling+reliable+backends...;Patching+distributed+systems...;Training+models.+Shipping+code.;ACCESS+GRANTED" alt="typing"/></a>
 
