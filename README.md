@@ -93,6 +93,6 @@
 ### `[ SYS.TELEMETRY ]`
 
 <div align="center">
-  <img height="165" src="./profile-summary-card-output/merko/3-stats.svg"/>
-  <img height="165" src="./profile-summary-card-output/merko/2-most-commit-language.svg"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Hamzenium&show_icons=true&bg_color=0a0f0a&border_color=39ff14&title_color=39ff14&text_color=9be89b&icon_color=00ff41"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hamzenium&layout=compact&bg_color=0a0f0a&border_color=39ff14&title_color=39ff14&text_color=9be89b"/>
 </div>
