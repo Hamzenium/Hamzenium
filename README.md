@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020402,50:0b3d0b,100:39ff14&height=160&section=header&text=HAMZA%20%2F%2F%20SYS&fontSize=46&fontColor=39ff14&fontAlign=50&fontAlignY=42&desc=backend%20%7C%20distributed%20systems%20%7C%20applied%20ML&descSize=15&descAlignY=66&descColor=9be89b" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020402,50:0b3d0b,100:39ff14&height=160&section=header&text=HAMZA%3A%3ABACKEND&fontSize=40&fontColor=39ff14&fontAlign=50&fontAlignY=42&desc=distributed%20systems%20%7C%20applied%20ML%20%7C%20DevOps&descSize=15&descAlignY=66&descColor=9be89b" alt="header"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=900&color=39FF14&background=0A0F0A00&center=true&vCenter=true&width=640&lines=root%40hamzenium%3A~%24+.%2Finit+--systems;Compiling+reliable+backends...;Patching+distributed+systems...;Training+models.+Shipping+code.;ACCESS+GRANTED" alt="typing"/></a>
 
@@ -36,7 +36,7 @@
       <img src="https://img.shields.io/badge/Java-0d1f0d?style=flat-square&logo=openjdk&logoColor=39ff14"/>
       <img src="https://img.shields.io/badge/Python-0d1f0d?style=flat-square&logo=python&logoColor=39ff14"/>
       <img src="https://img.shields.io/badge/C%2B%2B-0d1f0d?style=flat-square&logo=cplusplus&logoColor=39ff14"/>
-      <img src="https://img.shields.io/badge/SQL-0d1f0d?style=flat-square&logoColor=39ff14"/>
+      <img src="https://img.shields.io/badge/SQL-0d1f0d?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzlmZjE0IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPGVsbGlwc2UgY3g9IjEyIiBjeT0iNiIgcng9IjgiIHJ5PSIzIi8%2BPHBhdGggZD0iTTQgNnY2YzAgMS42NiAzLjU4IDMgOCAzczgtMS4zNCA4LTNWNiIvPjxwYXRoIGQ9Ik00IDEydjZjMCAxLjY2IDMuNTggMyA4IDNzOC0xLjM0IDgtM3YtNiIvPjwvc3ZnPg%3D%3D"/>
     </td>
   </tr>
   <tr>
@@ -62,6 +62,8 @@
       <img src="https://img.shields.io/badge/TensorFlow-0d1f0d?style=flat-square&logo=tensorflow&logoColor=39ff14"/>
       <img src="https://img.shields.io/badge/Hugging%20Face-0d1f0d?style=flat-square&logo=huggingface&logoColor=39ff14"/>
       <img src="https://img.shields.io/badge/ONNX-0d1f0d?style=flat-square&logo=onnx&logoColor=39ff14"/>
+      <img src="https://img.shields.io/badge/RAG-0d1f0d?style=flat-square&logoColor=39ff14"/>
+      <img src="https://img.shields.io/badge/LangGraph-0d1f0d?style=flat-square&logoColor=39ff14"/>
       <img src="https://img.shields.io/badge/pgvector-0d1f0d?style=flat-square&logo=postgresql&logoColor=39ff14"/>
       <img src="https://img.shields.io/badge/MLflow-0d1f0d?style=flat-square&logo=mlflow&logoColor=39ff14"/>
     </td>
@@ -79,12 +81,8 @@
   <tr>
     <td><code>APIS</code></td>
     <td>
-      <img src="https://img.shields.io/badge/REST-0d1f0d?style=flat-square&logoColor=39ff14"/>
-      <img src="https://img.shields.io/badge/gRPC-0d1f0d?style=flat-square&logoColor=39ff14"/>
-    </td>
-  </tr>
-</table>
-
+      <img src="https://img.shields.io/badge/REST-0d1f0d?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzlmZjE0IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTcgMTBoMTRsLTQtNCIvPjxwYXRoIGQ9Ik0xNyAxNEgzbDQgNCIvPjwvc3ZnPg%3D%3D"/>
+      <img src="https://img.shields.io/badge/gRPC-0d1f0d?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAy
 ---
 
 ### `[ SYS.EXPERIENCE ]`
