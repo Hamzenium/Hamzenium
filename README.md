@@ -61,8 +61,6 @@
       <img src="https://img.shields.io/badge/TensorFlow-0d1f0d?style=flat-square&logo=tensorflow&logoColor=39ff14"/>
       <img src="https://img.shields.io/badge/Hugging%20Face-0d1f0d?style=flat-square&logo=huggingface&logoColor=39ff14"/>
       <img src="https://img.shields.io/badge/ONNX-0d1f0d?style=flat-square&logo=onnx&logoColor=39ff14"/>
-      <img src="https://img.shields.io/badge/RAG-0d1f0d?style=flat-square&logoColor=39ff14"/>
-      <img src="https://img.shields.io/badge/LangGraph-0d1f0d?style=flat-square&logoColor=39ff14"/>
       <img src="https://img.shields.io/badge/pgvector-0d1f0d?style=flat-square&logo=postgresql&logoColor=39ff14"/>
       <img src="https://img.shields.io/badge/MLflow-0d1f0d?style=flat-square&logo=mlflow&logoColor=39ff14"/>
     </td>
