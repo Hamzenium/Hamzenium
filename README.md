@@ -66,7 +66,7 @@
     </td>
   </tr>
   <tr>
-    <td><code>DEVOPS</code></td>
+    <td><code>DevOps</code></td>
     <td>
       <img src="https://img.shields.io/badge/Linux-0d1f0d?style=flat-square&logo=linux&logoColor=39ff14"/>
       <img src="https://img.shields.io/badge/Bash-0d1f0d?style=flat-square&logo=gnubash&logoColor=39ff14"/>
