@@ -1,44 +1,85 @@
-## Area of Interests
-**Backend/Systems • Distributed Systems • Applied Machine Learning**
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020402,50:0b3d0b,100:39ff14&height=160&section=header&text=HAMZA%20%2F%2F%20SYS&fontSize=46&fontColor=39ff14&fontAlign=50&fontAlignY=42&desc=backend%20%7C%20distributed%20systems%20%7C%20applied%20ML&descSize=15&descAlignY=66&descColor=9be89b" alt="header"/>
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=900&color=39FF14&background=0A0F0A00&center=true&vCenter=true&width=640&lines=root%40hamza%3A~%24+.%2Finit+--systems;Compiling+reliable+backends...;Patching+distributed+systems...;Training+models.+Shipping+code.;ACCESS+GRANTED" alt="typing"/></a>
+
+<br/>
+
+<a href="https://github.com/Hamzenium"><img src="https://img.shields.io/badge/GITHUB-Hamzenium-0a0f0a?style=for-the-badge&logo=github&logoColor=39ff14&labelColor=0a0f0a&color=39ff14"/></a>
+<a href="https://huggingface.co/Hamzenium"><img src="https://img.shields.io/badge/HUGGING%20FACE-Hamzenium-0a0f0a?style=for-the-badge&logo=huggingface&logoColor=39ff14&labelColor=0a0f0a&color=39ff14"/></a>
+<!-- <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LINKEDIN-connect-0a0f0a?style=for-the-badge&logo=linkedin&logoColor=39ff14&labelColor=0a0f0a&color=39ff14"/></a> -->
+
+</div>
 
 ---
 
-## Achievements
+### `[ SYS.BOOT ]`
 
-- **1st Place**, Microsoft Hackathon
-- **Among the Top 8 Nationally**, Canadian Engineering Competition 2023 - Programming
-- **2nd Place in the Ontario Province**, Ontario Engineering Competition 2022 - Programming
-- **3rd Place**, Hack ITE 2023
-- **1st Place**, York Engineering Competition 2023 - Programming
-- **2nd Place**, York Engineering Competition 2022 - Programming
-
----
-  
-## Recent Roles
-- **Software Engineer (Co-op)** @ Kinaxis (Core Algorithms Team) (May 2025 - Aug 2025)
-- **Machine Learning Engineer** @ RBC Borealis (Mar 2025 - May 2025)
-- **Software Engineer (Co-op)** @ BlackBerry QNX (May 2024 - Aug 2024)
-- **Undergraduate Research Assistant** @ PICSSL Lab (Sep 2023 - April 2024)
-- **Co-founder & Software Engineer** @ CelAI (Aug 2023 - Present)
-- **Software Engineer (Co-op)** @ PwC (May 2023 - Aug 2023)
-- **Software Engineer (Co-op)** @ BEST - Lab2Client (May 2023 - Aug 2023)
-- **Software Engineer (Co-op)** @ Ontario Government (Nov 2022 - Apr 2023)
-- **Process Engineer (Contract Part-time)** @ AM-Tech Consultants (Tesla & Faraday Futures) (Dec 2021 - Mar 2022)
+```text
+      ___
+     [o_o]     root@hamzenium:~$ whoami
+    /|_=_|\    > engineer
+     d   b     > focus: backend, distributed systems, applied ML
+               > status: online
+               > currently: Building DistributeX // contributing to etcd-operator
+```
 
 ---
 
-## Open-Source Contributions
-- **[Kubernetes etcd-operator](https://github.com/etcd-io/etcd-operator)** — CNCF Kubernetes Operator for automated etcd cluster management
-- **[ViT Deepfake Classifier](https://huggingface.co/Hamzenium/ViT-Deepfake-Classifier)** — Hugging Face Vision Transformer model for deepfake detection (~200 monthly downloads)
+### `[ SYS.STACK ]`
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,go,cpp,kubernetes,docker,pytorch,postgres,linux,git&theme=dark"/>
+</p>
+<!-- Edit the list: https://github.com/tandpfun/skill-icons#icons-list -->
 
 ---
 
-# GitHub Stats 📊:
-![](https://github-readme-stats.vercel.app/api?username=Hamzenium&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Hamzenium&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Hamzenium&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+### `[ SYS.EXPERIENCE ]`
+
+| Period | Role | Company |
+|:-------|:-----|:--------|
+| May 2025 – Aug 2025 | Software Engineer (Co-op), Core Algorithms | **Kinaxis** |
+| Mar 2025 – May 2025 | Machine Learning Engineer | **RBC Borealis** |
+| May 2024 – Aug 2024 | Software Engineer (Co-op) | **BlackBerry QNX** |
+| Sep 2023 – Apr 2024 | Undergraduate Research Assistant | **PICSSL Lab** |
+| Aug 2023 – Aug 2024 | Co-founder & Software Engineer | **CelAI** |
+| May 2023 – Aug 2023 | Software Engineer (Co-op) | **PwC** |
+| May 2023 – Aug 2023 | Software Engineer (Co-op) | **BEST – Lab2Client** |
+| Nov 2022 – Apr 2023 | Software Engineer (Co-op) | **Ontario Government** |
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Hamzenium&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### `[ SYS.OPEN_SOURCE ]`
+
+| Repo | Payload |
+|:-----|:--------|
+| [**etcd-io/etcd-operator**](https://github.com/etcd-io/etcd-operator) | CNCF Kubernetes Operator for automated etcd cluster management |
+| [**ViT-Deepfake-Classifier**](https://huggingface.co/Hamzenium/ViT-Deepfake-Classifier) | Vision Transformer for deepfake detection on Hugging Face (~200 monthly downloads) |
+
+---
+
+### `[ SYS.ACHIEVEMENTS_UNLOCKED ]`
+
+| Rank | Event |
+|:-----|:------|
+| **1st** | Microsoft Hackathon |
+| **1st** | York Engineering Competition 2023, Programming |
+| **Top 8 Nationally** | Canadian Engineering Competition 2023, Programming |
+| **2nd in Ontario** | Ontario Engineering Competition 2022, Programming |
+| **2nd** | York Engineering Competition 2022, Programming |
+| **3rd** | Hack ITE 2023 |
+
+---
+
+### `[ SYS.TELEMETRY ]`
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Hamzenium&show_icons=true&include_all_commits=true&count_private=true&hide_border=false&bg_color=0a0f0a&border_color=39ff14&title_color=39ff14&text_color=9be89b&icon_color=00ff41"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hamzenium&layout=compact&hide_border=false&bg_color=0a0f0a&border_color=39ff14&title_color=39ff14&text_color=9be89b"/>
+  <br/>
+  <img src="https://streak-stats.demolab.com/?user=Hamzenium&background=0A0F0A&border=39FF14&ring=39FF14&fire=00FF41&currStreakNum=39FF14&sideNums=39FF14&currStreakLabel=39FF14&sideLabels=9BE89B&dates=5A7A5A&stroke=1A3A1A"/>
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020402,50:0b3d0b,100:39ff14&height=60&section=footer" width="100%"/>
