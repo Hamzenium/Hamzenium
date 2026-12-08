@@ -93,10 +93,6 @@
 ### `[ SYS.TELEMETRY ]`
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Hamzenium&show_icons=true&include_all_commits=true&count_private=true&hide_border=false&bg_color=0a0f0a&border_color=39ff14&title_color=39ff14&text_color=9be89b&icon_color=00ff41"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hamzenium&layout=compact&hide_border=false&bg_color=0a0f0a&border_color=39ff14&title_color=39ff14&text_color=9be89b"/>
-  <br/>
-  <img src="https://streak-stats.demolab.com/?user=Hamzenium&background=0A0F0A&border=39FF14&ring=39FF14&fire=00FF41&currStreakNum=39FF14&sideNums=39FF14&currStreakLabel=39FF14&sideLabels=9BE89B&dates=5A7A5A&stroke=1A3A1A"/>
+  <img height="165" src="./profile-summary-card-output/merko/3-stats.svg"/>
+  <img height="165" src="./profile-summary-card-output/merko/2-most-commit-language.svg"/>
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020402,50:0b3d0b,100:39ff14&height=60&section=footer" width="100%"/>
