@@ -96,7 +96,7 @@
 | Sep 2023 – Apr 2024 | Undergraduate Research Assistant | **PICSSL Lab** |
 | Aug 2023 – Aug 2024 | Builder | **CelAI** |
 | May 2023 – Aug 2023 | Software Engineer | **PwC** |
-| May 2023 – Aug 2023 | Software Engineer | **BEST – Lab2Client** |
+| May 2023 – Aug 2023 | Software Engineer | **YSpace – Lab2Client** |
 | Nov 2022 – Apr 2023 | Software Engineer | **Ontario Government** |
 
 ---
